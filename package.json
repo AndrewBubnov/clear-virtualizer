@@ -35,13 +35,13 @@
     "name": "Andrew Bubnov"
   },
   "license": "MIT",
-  "homepage": "https://github.com/AndrewBubnov/virtualize#readme",
+  "homepage": "https://github.com/AndrewBubnov/clear-virtualizer#readme",
   "bugs": {
-    "url": "https://github.com/AndrewBubnov/virtualize/issues"
+    "url": "https://github.com/AndrewBubnov/clear-virtualizer/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AndrewBubnov/virtualize.git"
+    "url": "git+https://github.com/AndrewBubnov/clear-virtualizer.git"
   },
   "keywords": [
     "react",

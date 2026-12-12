@@ -18,11 +18,11 @@ Paths below are relative to the installed package root:
 
 Absolute URLs — valid from anywhere, but describe the master branch, not your installed version:
 
-- [Source](https://github.com/AndrewBubnov/virtualize/tree/master/src): engine, hook, and utilities (the `src/` tree is not shipped).
-- [Sandbox](https://github.com/AndrewBubnov/virtualize/tree/master/sandbox): demo app behind the live playground (vertical, horizontal, and table pages).
-- [Tests](https://github.com/AndrewBubnov/virtualize/tree/master/src/__tests__): unit/integration suites and Playwright e2e probes; the pre-push hook runs the smoke scenario from this directory.
+- [Source](https://github.com/AndrewBubnov/clear-virtualizer/tree/master/src): engine, hook, and utilities (the `src/` tree is not shipped).
+- [Sandbox](https://github.com/AndrewBubnov/clear-virtualizer/tree/master/sandbox): demo app behind the live playground (vertical, horizontal, and table pages).
+- [Tests](https://github.com/AndrewBubnov/clear-virtualizer/tree/master/src/__tests__): unit/integration suites and Playwright e2e probes; the pre-push hook runs the smoke scenario from this directory.
 - [Playground](https://clear-virtualize-sandbox.vercel.app/): live sandbox, click around without setup.
-- [npm](https://www.npmjs.com/package/clear-virtualizer) · [GitHub](https://github.com/AndrewBubnov/virtualize)
+- [npm](https://www.npmjs.com/package/clear-virtualizer) · [GitHub](https://github.com/AndrewBubnov/clear-virtualizer)
 
 ## Quick start
 

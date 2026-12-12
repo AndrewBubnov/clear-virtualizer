@@ -6,9 +6,9 @@ metadata:
   library: 'clear-virtualizer'
   framework: react
   sources:
-    - https://github.com/AndrewBubnov/virtualize/blob/master/README.md
-    - https://github.com/AndrewBubnov/virtualize/blob/master/src/hooks/useVirtualizer.ts
-    - https://github.com/AndrewBubnov/virtualize/blob/master/src/utils.ts
+    - https://github.com/AndrewBubnov/clear-virtualizer/blob/master/README.md
+    - https://github.com/AndrewBubnov/clear-virtualizer/blob/master/src/hooks/useVirtualizer.ts
+    - https://github.com/AndrewBubnov/clear-virtualizer/blob/master/src/utils.ts
 ---
 
 # clear-virtualizer — getting started (agent skill)
