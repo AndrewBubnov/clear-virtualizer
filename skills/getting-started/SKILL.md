@@ -1,14 +1,14 @@
 ---
 name: clear-virtualizer
-description: Setup and usage of clear-virtualizer, a React hook for virtualized lists and tables with dynamic row heights measured automatically via ResizeObserver. Read this before writing code against the library: install, API, measurement rules, scrollToIndex settle semantics, headerHeight, SSR, and pitfalls.
+description: "Setup and usage of clear-virtualizer, a React hook for virtualized lists and tables with dynamic row heights measured automatically via ResizeObserver. Read this before writing code against the library: install, API, measurement rules, scrollToIndex settle semantics, headerHeight, SSR, and pitfalls."
 metadata:
-	type: library
-	library: 'clear-virtualizer'
-	framework: react
-	sources:
-		- https://github.com/AndrewBubnov/virtualize/blob/master/README.md
-		- https://github.com/AndrewBubnov/virtualize/blob/master/src/hooks/useVirtualizer.ts
-		- https://github.com/AndrewBubnov/virtualize/blob/master/src/utils.ts
+  type: library
+  library: 'clear-virtualizer'
+  framework: react
+  sources:
+    - https://github.com/AndrewBubnov/virtualize/blob/master/README.md
+    - https://github.com/AndrewBubnov/virtualize/blob/master/src/hooks/useVirtualizer.ts
+    - https://github.com/AndrewBubnov/virtualize/blob/master/src/utils.ts
 ---
 
 # clear-virtualizer — getting started (agent skill)
